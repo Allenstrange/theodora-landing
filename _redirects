@@ -1,0 +1,5 @@
+# Netlify _redirects file
+# Currently a single static index.html — no client-side routing needed.
+# Kept here so future sections (e.g. /blog/:slug) can be added without restructuring.
+
+/*    /index.html   200

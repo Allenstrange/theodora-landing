@@ -1,0 +1,24 @@
+# Netlify configuration
+# Documentation: https://docs.netlify.com/configure-netlify/netlify-configuration-file/
+
+[build]
+  publish = "."
+
+# SPA-style fallback isn't needed for a static landing page, but
+# adding the file makes future routing changes trivial.
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options         = "DENY"
+    X-Content-Type-Options  = "nosniff"
+    Referrer-Policy         = "strict-origin-when-cross-origin"
+    Permissions-Policy      = "camera=(), microphone=(), geolocation=()"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Long-cache the static assets; HTML stays default (re-validated each visit)
+# so future edits to index.html show up immediately without a hard refresh.

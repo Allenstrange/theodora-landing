@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 625" preserveAspectRatio="xMidYMid slice" role="img" aria-label="About portrait placeholder for Theodora Opara">
+  <defs>
+    <linearGradient id="bgGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE0EC"/>
+      <stop offset="100%" stop-color="#FF9DBF"/>
+    </linearGradient>
+    <linearGradient id="skinGrad2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5B3825"/>
+      <stop offset="100%" stop-color="#3A2418"/>
+    </linearGradient>
+    <linearGradient id="topGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F8E0EA"/>
+    </linearGradient>
+    <radialGradient id="haloGrad2" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="500" height="625" fill="url(#bgGrad2)"/>
+  <ellipse cx="250" cy="240" rx="200" ry="220" fill="url(#haloGrad2)"/>
+
+  <!-- Hair back -->
+  <path d="M 140 230 Q 130 380 165 510 Q 180 555 210 570 L 290 570 Q 320 555 335 510 Q 370 380 360 230 Q 350 150 250 145 Q 150 150 140 230 Z" fill="#1A0F08"/>
+
+  <!-- Top -->
+  <path d="M 100 470 Q 130 440 175 435 L 325 435 Q 370 440 400 470 L 460 625 L 40 625 Z" fill="url(#topGrad)"/>
+
+  <!-- Neck -->
+  <path d="M 220 400 L 220 460 Q 220 472 232 476 L 268 476 Q 280 472 280 460 L 280 400 Z" fill="url(#skinGrad2)"/>
+
+  <!-- Head -->
+  <ellipse cx="250" cy="295" rx="92" ry="112" fill="url(#skinGrad2)"/>
+
+  <!-- Hair front -->
+  <path d="M 160 240 Q 175 190 230 180 Q 250 175 250 175 Q 250 175 270 180 Q 325 190 340 240 Q 340 215 320 205 Q 290 200 250 200 Q 210 200 180 205 Q 160 215 160 240 Z" fill="#1A0F08"/>
+
+  <!-- Subtle features -->
+  <ellipse cx="222" cy="298" rx="2.5" ry="3" fill="#FFFFFF" opacity="0.5"/>
+  <ellipse cx="278" cy="298" rx="2.5" ry="3" fill="#FFFFFF" opacity="0.5"/>
+  <path d="M 240 350 Q 250 356 260 350" stroke="#FFFFFF" stroke-width="1.6" fill="none" opacity="0.4" stroke-linecap="round"/>
+
+  <text x="250" y="610" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" fill="#9D1F50" opacity="0.55" letter-spacing="2">PLACEHOLDER</text>
+</svg>
